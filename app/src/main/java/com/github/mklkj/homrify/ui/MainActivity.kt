@@ -79,7 +79,7 @@ class MainActivity : ComponentActivity() {
         runCatching {
             withContext(Dispatchers.IO) {
                 ocrEngine?.detect(
-                    bmp = bmp,
+                    image = bmp,
                     scaleUp = scaleUp,
                     maxSideLen = maxSideLen,
                     padding = padding,
