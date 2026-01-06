@@ -12,3 +12,8 @@ wget https://github.com/liebharc/homr/releases/download/onnx_checkpoints/encoder
 unzip encoder.zip
 rm encoder.zip
 mv *.onnx app/src/main/assets/models/
+
+wget https://github.com/opencv/opencv/releases/download/4.13.0/opencv-4.13.0-android-sdk.zip -O opencv.zip
+unzip opencv.zip
+mv OpenCV-android-sdk/sdk opencv
+rm -rf OpenCV-android-sdk opencv.zip

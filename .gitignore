@@ -15,3 +15,6 @@
 local.properties
 *.onnx
 *.pth
+*.zip
+opencv
+.kotlin/
